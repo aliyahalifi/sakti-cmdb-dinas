@@ -7,7 +7,7 @@ import saktiLogo from "@/assets/sakti-logo.png";
 const menuItems = [
   { name: "Dashboard", path: "/", icon: "grid" },
   { name: "Change Management", path: "/change-management", icon: "refresh" },
-  { name: "CMDB", path: "/cmdb", icon: "database" },
+  { name: "CMDB", path: "/cmdb-dinas", icon: "database" },
 ];
 
 const DashboardLayout = () => {

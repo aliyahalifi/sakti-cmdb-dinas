@@ -9,10 +9,11 @@ import ChangeManagement from "./pages/ChangeManagement";
 import ChangeManagementDetail from "./pages/ChangeManagementDetail";
 import ChangeManagementCalendar from "./pages/ChangeManagementCalendar";
 import ChangeManagementForm from "./pages/ChangeManagementForm";
-import CMDB from "./pages/CMDB";
-import CMDBCategory from "./pages/CMDBCategory";
-import CMDBDetail from "./pages/CMDBDetail";
-import CMDBHistory from "./pages/CMDBHistory";
+import CMDBDinas from "./pages/CMDBDinas";
+import CMDBCategoryDinas from "./pages/CMDBCategoryDinas";
+import CMDBSubCategoryDinas from "./pages/CMDBSubCategoryDinas";
+import CMDBDetailDinas from "./pages/CMDBDetailDinas";
+import CMDBHistoryDinas from "./pages/CMDBHistoryDinas";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,10 +31,11 @@ const App = () => (
             <Route path="/change-management/detail/:id" element={<ChangeManagementDetail />} />
             <Route path="/change-management/form/:id" element={<ChangeManagementForm />} />
             <Route path="/change-management/calendar" element={<ChangeManagementCalendar />} />
-            <Route path="/cmdb" element={<CMDB />} />
-            <Route path="/cmdb/:category" element={<CMDBCategory />} />
-            <Route path="/cmdb/detail/:id" element={<CMDBDetail />} />
-            <Route path="/cmdb/history/:id" element={<CMDBHistory />} />
+            <Route path="/cmdb-dinas" element={<CMDBDinas />} />
+            <Route path="/cmdb-dinas/:category" element={<CMDBCategoryDinas />} />
+            <Route path="/cmdb-dinas/:category/:subcategory" element={<CMDBSubCategoryDinas />} />
+            <Route path="/cmdb-dinas/detail/:id" element={<CMDBDetailDinas />} />
+            <Route path="/cmdb-dinas/history/:id" element={<CMDBHistoryDinas />} />
           </Route>
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
